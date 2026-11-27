@@ -1,0 +1,4 @@
+memory.json
+node_modules/
+.env
+*.log
